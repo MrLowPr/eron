@@ -516,44 +516,33 @@ export function GuestLanding({ data }: { data: GuestLandingData }) {
       <MockupNavbar className="rv" style={dVar(0)} />
 
       {/* ── Hero ── */}
-      <section id="atas" className="flex justify-center border-b border-border bg-background">
-        <div className="flex w-full max-w-[1400px] flex-col items-start gap-5 px-4 pb-16 pt-[72px]">
-          <span
-            className="rv chip-indigo inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-semibold"
+      <section id="atas" className="flex justify-center border-b border-border">
+        <div className="flex w-full max-w-[1400px] flex-col items-start gap-3 px-4 pb-12 pt-12">
+          <h1
+            className="rv max-w-[720px] text-[30px] font-semibold leading-[1.2] tracking-[-0.02em] sm:text-[38px]"
             style={dVar(1)}
           >
-            <Flame className="h-3 w-3" />
-            Lagi ramai minggu ini
-          </span>
-          <h1
-            className="rv max-w-[820px] text-[40px] font-extrabold leading-[1.08] tracking-[-0.025em] sm:text-[52px]"
-            style={dVar(2)}
-          >
-            Obrolan paling seru lagi terjadi di sini. <span className="text-primary">Sudah intip belum?</span>
+            Diskusi teknologi, hobi, dan karya kreatif.
           </h1>
-          <p className="rv max-w-[620px] text-[18px] leading-[1.55] text-muted-foreground" style={dVar(3)}>
-            Eron adalah tempat komunitas modern diskusi &amp; berbagi seputar teknologi, hobi, dan karya kreatif.
-            Baca dulu yang lagi viral, daftar kalau kamu sudah ingin ikut nimbrung.
+          <p className="rv max-w-[600px] text-[16px] leading-[1.6] text-muted-foreground" style={dVar(2)}>
+            Baca percakapan yang sedang berjalan tanpa akun. Masuk hanya saat kamu ingin menulis, berkomentar,
+            atau memberi suara.
           </p>
-          <div className="rv mt-2 flex flex-wrap gap-3" style={dVar(4)}>
+          <div className="rv mt-2 flex flex-wrap gap-2.5" style={dVar(3)}>
             <Link
               href="#feed"
-              className="inline-flex h-11 items-center gap-2 rounded-[10px] bg-primary px-6 text-[15px] font-semibold text-primary-foreground shadow-sm hover:bg-primary/90"
+              className="inline-flex h-10 items-center gap-2 rounded-[10px] bg-primary px-4 text-sm font-medium text-primary-foreground hover:bg-primary/90"
             >
               <ArrowDown className="h-4 w-4" />
-              Lihat diskusi dulu
+              Lihat diskusi
             </Link>
             <Link
               href="/register"
-              className="inline-flex h-11 items-center rounded-[10px] border border-border bg-background px-6 text-[15px] font-medium hover:bg-accent hover:text-accent-foreground"
+              className="inline-flex h-10 items-center rounded-[10px] border border-border px-4 text-sm font-medium hover:bg-accent hover:text-accent-foreground"
             >
-              Buat akun gratis
+              Buat akun
             </Link>
           </div>
-          <p className="rv text-[13px] text-muted-foreground" style={dVar(5)}>
-            Tidak perlu daftar untuk membaca. Akun hanya dibutuhkan untuk memberi suara, berkomentar, dan membuat
-            postingan.
-          </p>
         </div>
       </section>
 
