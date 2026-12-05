@@ -16,6 +16,9 @@ export function Footer() {
             Kategori
           </Link>
           {/* ══ link "Cari" disembunyikan dulu (searchbar juga di-hide di navbar) ══ */}
+          <Link href="/about" className="hover:text-foreground">
+            Tentang
+          </Link>
           <Link href="/privasi" className="hover:text-foreground">
             Privasi
           </Link>
